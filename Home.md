@@ -20,6 +20,7 @@ Some commands are only available if you are inside a correct host or in an alien
 
 * **move** + **north/east/south/west/up/down**: Go to the adjacent room in any of the directions, if able.
 * **look**: Look around your current room.
+* **look** + "target": Look at an specific legal target.
 * **enter** + "target": Enter an object.
 * **exit**: Exit from inside your container.
 * **infect** + "target": Try to infect and parasitize a target.
