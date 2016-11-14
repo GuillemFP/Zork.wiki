@@ -18,11 +18,11 @@ _Soon it will be here!_
 
 Some commands are only available if you are inside a correct host or in an alien form (_e.g. you can move through a vent if you are in larva form or inside a small host_)
 
-* **move** + **north/east/south/west/up/down**: Go to the adjacent room in any of the directions, if able.
+* **move** + **north/west/south/east**: Go to the adjacent room in any of the directions, if able.
 * **look**: Look around your current room.
 * **look** + "target": Look at an specific legal target.
-* **enter** + "target": Enter an object.
-* **exit**: Exit from inside your container.
+* **look** + "target1" + **inside** "target2": Look at an specific legal target inside another target.
+* **open** + **north/west/south/east**: Open a door at the specified direction.
 * **infect** + "target": Try to infect and parasitize a target.
 * **attack** + "target": Try to damage an npc or object.
 * **take** + "target": Try to take some object or npc.
