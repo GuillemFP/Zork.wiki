@@ -22,7 +22,7 @@ Some commands are only available if you are inside a correct host or in an alien
 * **look**: Look around your current room.
 * **look** + "target": Look at something specific.
 * **look** + "target1" + **inside** "target2": Look at something inside another object, npc or room.
-* **open** + **north/west/south/east**: Open a door at the specified direction.
+* **open** + "direction": Open a door at the specified direction.
 * **state**: Describes your current state.
 * **inventory**: Checks the items you possess.
 * **take** + "target": Try to take some object or npc.
