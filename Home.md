@@ -15,6 +15,7 @@ There are differents endings depending on the approach you take in the game. Got
 ![](https://s21.postimg.org/w4llex9fb/Map_Zork.png)
 
 *Green*: Connexions through human-sized doors.
+
 *Red*: Connexion through vents (not suitable for humans).
 
 ## Commands
