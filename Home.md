@@ -12,7 +12,7 @@ There are differents endings depending on the approach you take in the game. Got
 
 ## Map
 
-
+![](https://s21.postimg.org/w4llex9fb/Map_Zork.png)
 
 ## Commands
 
