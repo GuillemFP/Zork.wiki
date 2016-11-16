@@ -12,7 +12,7 @@ There are differents endings depending on the approach you take in the game. Got
 
 ## Map
 
-_Soon it will be here!_
+
 
 ## Commands
 
@@ -34,3 +34,8 @@ Some commands are only available if you are inside a correct host or in an alien
 * **infect** + "target": Try to infect and parasitize a target.
 * **feed**: Feed on your current host.
 * **evolve**: Evolve once you have feeded enough from hosts.
+
+## Endings
+* **Survivor**: You are the last standing living creature in the ship. Or at least there isn't another that poses a threat to you.
+* **Fugitive**: You are able to flee from the spaceship in order to return to your natal planet.
+* **Dead alien meat**: You are killed inside the ship.
