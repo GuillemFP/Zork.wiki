@@ -29,7 +29,8 @@ Some commands are only available if you are inside a correct host or in an alien
 * **take** + "target1" + **from** + "target2": Take some object from inside another object, npc or room.
 * **drop** + "target": Drop something in your invetory into your current room.
 * **drop** + "target1" + **into** + "target2": Drop something in your invetory into another legal object.
+* **attack** + "target": Try to damage an npc with your natural weapons.
+* **attack** + "target" + **with** + "weapon": Try to damage an npc with a specific weapon.
 * **infect** + "target": Try to infect and parasitize a target.
-* **attack** + "target": Try to damage an npc or object.
 * **feed**: Feed on your current host.
 * **evolve**: Evolve once you have feeded enough from hosts.
