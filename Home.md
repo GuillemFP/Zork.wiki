@@ -14,6 +14,9 @@ There are differents endings depending on the approach you take in the game. Got
 
 ![](https://s21.postimg.org/w4llex9fb/Map_Zork.png)
 
+*Green*: Connexions through human-sized doors.
+*Red*: Connexion through vents (not suitable for humans).
+
 ## Commands
 
 Some commands are only available if you are inside a correct host or in an alien form (_e.g. you can move through a vent if you are in larva form or inside a small host_)
